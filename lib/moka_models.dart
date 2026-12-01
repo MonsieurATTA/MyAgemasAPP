@@ -68,14 +68,15 @@ class Adherent {
       'designation',
     ]);
 
-    final lienPhoto = _pickString(json, const [
-      'lien_photo',
-      'lienphoto',
-      'lien_photo_client',
-      'photo',
-      'photo_client',
-      'url_photo',
-    ]) ??
+    final lienPhoto =
+        _pickString(json, const [
+          'lien_photo',
+          'lienphoto',
+          'lien_photo_client',
+          'photo',
+          'photo_client',
+          'url_photo',
+        ]) ??
         '';
 
     return Adherent(
@@ -211,9 +212,8 @@ class Adherent {
     /*     if (telephone.isNotEmpty) MapEntry('Téléphone', telephone),
  */
     if (cellulaire.isNotEmpty) MapEntry('Téléphone', cellulaire),
-    if (cumulCotise.isNotEmpty) MapEntry('Cumul cotisé', cumulCotise),
-    if (cotisationAdherent.isNotEmpty)
-      MapEntry('Cotisation adhérent', cotisationAdherent),
+    /* if (cumulCotise.isNotEmpty) MapEntry('Cumul cotisé', cumulCotise), */
+    if (cotisationAdherent.isNotEmpty) MapEntry('Prime', cotisationAdherent),
     if (police.isNotEmpty) MapEntry('Police', police),
   ];
 }
